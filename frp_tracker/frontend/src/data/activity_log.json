@@ -1,5 +1,14 @@
 [
   {
+    "ts": "2026-12-27T18:26:20",
+    "date": "2026-12-27",
+    "new_jobs": 0,
+    "new_programs": 0,
+    "email_sent": true,
+    "email_error": null,
+    "scan_errors": []
+  },
+  {
     "ts": "2026-12-26T18:01:18",
     "date": "2026-12-26",
     "new_jobs": 0,
@@ -794,15 +803,6 @@
   {
     "ts": "2026-09-27T17:36:04",
     "date": "2026-09-27",
-    "new_jobs": 0,
-    "new_programs": 0,
-    "email_sent": true,
-    "email_error": null,
-    "scan_errors": []
-  },
-  {
-    "ts": "2026-09-26T16:58:30",
-    "date": "2026-09-26",
     "new_jobs": 0,
     "new_programs": 0,
     "email_sent": true,
