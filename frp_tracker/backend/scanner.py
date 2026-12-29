@@ -93,8 +93,6 @@ ROTATIONAL_KEYWORDS = [
 # Titles containing these words are NOT rotational programs even if they match above
 ROTATIONAL_BLOCKLIST = [
     "investment banking analyst",
-    "full-time analyst",
-    "full time analyst",
     "summer analyst",
     "internship",
     "intern ",
@@ -121,8 +119,7 @@ def is_rotational(title):
 # At least ONE must appear in the fetched page body.
 YEAR_CONFIRM_PHRASES = [
     "2027", "class of 2027", "graduating in 2027", "graduate of 2027",
-    "start date: 2027", "starting in 2027", "summer 2027", "fall 2027",
-    "january 2027", "june 2027", "july 2027", "august 2027",
+    "start date: 2027", "starting in 2027", "summer 2027", "fall 2027", "june 2027", "july 2027", "august 2027",
 ]
 
 def verify_year_in_description(job):
