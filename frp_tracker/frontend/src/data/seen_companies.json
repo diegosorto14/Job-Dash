@@ -192,8 +192,8 @@
     "title": "2027 Finance Analyst Rotational Program - Early Careers"
   },
   "usbank": {
-    "date": "2026-09-09",
-    "title": "2027 Finance, Treasury, & Accounting Full-time Rotational Program - Finance Track"
+    "date": "2026-12-29",
+    "title": "2027 Business Banking Rotational Development Program"
   },
   "bosecorporation": {
     "date": "2026-09-09",
@@ -324,8 +324,8 @@
     "title": "Commercial Banking & Wealth Management Leadership Development Program"
   },
   "archer": {
-    "date": "2026-11-05",
-    "title": "Financial Analyst Rotational Program"
+    "date": "2026-12-29",
+    "title": "Associate Consultant (2027 Graduates, Top Secret Clearance)"
   },
   "andurilindustries": {
     "date": "2026-11-11",
@@ -414,5 +414,65 @@
   "stripe": {
     "date": "2026-12-25",
     "title": "Finance & Strategy Analyst Rotational Program"
+  },
+  "houlihanlokey": {
+    "date": "2026-12-29",
+    "title": "Summer 2028 Financial Analyst (Class of 2029) - Transaction Advisory Services \u2013 Financial and Accounting Due Diligence Reporting - Multiple Locations"
+  },
+  "thelubrizolcorporation": {
+    "date": "2026-12-29",
+    "title": "Financial Analyst - Finance Development Program"
+  },
+  "icumedical": {
+    "date": "2026-12-29",
+    "title": "Analyst, Finance Development Program Rotation (Hybrid-Lake Forest, IL or Dublin, OH)"
+  },
+  "appliedmaterials": {
+    "date": "2026-12-29",
+    "title": "FP&A Analyst New College Grad (MBA - Santa Clara, CA)"
+  },
+  "fortegra": {
+    "date": "2026-12-29",
+    "title": "FP&A Analyst"
+  },
+  "fnsinc": {
+    "date": "2026-12-29",
+    "title": "FP&A Analyst"
+  },
+  "duravant": {
+    "date": "2026-12-29",
+    "title": "Financial Planning & Analysis Analyst"
+  },
+  "universityofutah": {
+    "date": "2026-12-29",
+    "title": "Financial Planning and Analysis Partner- Central Office"
+  },
+  "intermountainhealth": {
+    "date": "2026-12-29",
+    "title": "Financial Analyst"
+  },
+  "pioneeringevolutionllc": {
+    "date": "2026-12-29",
+    "title": "Junior Financial Analyst"
+  },
+  "franklintempleton": {
+    "date": "2026-12-29",
+    "title": "Financial Analyst - FP&A"
+  },
+  "appian": {
+    "date": "2026-12-29",
+    "title": "Associate Consultant (2027 Graduates, Top Secret Clearance)"
+  },
+  "perfict": {
+    "date": "2026-12-29",
+    "title": "Business Analyst"
+  },
+  "atc": {
+    "date": "2026-12-29",
+    "title": "AI Business Analyst"
+  },
+  "spxtechnologies": {
+    "date": "2026-12-29",
+    "title": "Sales Rotational Associate"
   }
 }
