@@ -61,8 +61,8 @@ SEARCH_TERMS = [
     '"financial analyst" "new grad" 2027',
     '"fp&a analyst" "new grad" 2027',
     '"financial planning" analyst "class of 2027"',
-    '"financial analyst" "full time" "2027" entry level',
-    '"fp&a" "associate" "2027" "new grad"',
+    '"financial analyst" "full time" 2027 entry level',
+    '"fp&a" associate "new grad" 2027',
     # Consulting entry level
     '"associate consultant" "new grad" 2027',
     '"business analyst" consulting "new grad" 2027',
@@ -72,8 +72,8 @@ SEARCH_TERMS = [
     # Business Development Rotational
     '"business development rotational" 2027',
     '"business development program" "new grad" 2027',
-    '"rotational program" "business development" 2027',
-    # Broad new grad catch
+    'rotational program "business development" 2027',
+    # Broad catch
     'rotational program "new grad" "full time" 2027 finance',
     'entry level analyst "class of 2027" finance consulting',
 ]
@@ -126,7 +126,6 @@ TARGET_KEYWORDS = [
     "business development associate",
 ]
 
-# Titles containing these words are excluded even if they match above
 TARGET_BLOCKLIST = [
     "investment banking",
     "summer analyst",
@@ -144,12 +143,15 @@ TARGET_BLOCKLIST = [
     "marketing analyst",
     "hr analyst",
     "it analyst",
-    "legal",
-    "accounting analyst",  # exclude pure accounting, keep FP&A
+    "legal analyst",
 ]
 
+# Keep old name as alias so rest of code doesn't break
+ROTATIONAL_KEYWORDS = TARGET_KEYWORDS
+ROTATIONAL_BLOCKLIST = TARGET_BLOCKLIST
+
 def is_rotational(title):
-    """Return True if the title matches any target role for 2027 new grads."""
+    """Return True if title matches any 2027 new-grad target role."""
     t = title.lower()
     if not any(kw in t for kw in TARGET_KEYWORDS):
         return False
@@ -161,8 +163,7 @@ def is_rotational(title):
 # At least ONE must appear in the fetched page body.
 YEAR_CONFIRM_PHRASES = [
     "2027", "class of 2027", "graduating in 2027", "graduate of 2027",
-    "start date: 2027", "starting in 2027", "summer 2027", "fall 2027",
-    "january 2027", "june 2027", "july 2027", "august 2027",
+    "start date: 2027", "starting in 2027", "summer 2027", "fall 2027", "june 2027", "july 2027", "august 2027",
 ]
 
 def verify_year_in_description(job):
