@@ -354,6 +354,13 @@ def _any_match(pats, text):
     return any(p.search(text) for p in pats)
 
 
+def _extract_workday_company(sender_domain):
+    """Extract company slug from Workday subdomains like 'amazon.wd1.myworkdayjobs.com'."""
+    m = re.match(r'^([\w-]+)\.wd\d+\.myworkdayjobs\.com$', sender_domain)
+    if m:
+        return m.group(1).replace('-', ' ').replace('_', ' ')
+    return None
+
 def match_company(email, companies):
     """
     Match an email to a company in the list using 4 priority levels:
@@ -370,6 +377,12 @@ def match_company(email, companies):
     domain_m      = re.search(r'@([\w.-]+)', sender)
     sender_domain = domain_m.group(1) if domain_m else ""
     sender_name   = re.sub(r'<.*?>', '', sender).strip().strip('"')
+
+    # For Workday emails, prepend the company slug extracted from the subdomain
+    # so it flows through L1 domain matching like any other company domain
+    workday_co = _extract_workday_company(sender_domain)
+    if workday_co:
+        sender_domain = workday_co + " " + sender_domain
 
     # A strong confirmation phrase must be present for L3/L4 to fire —
     # prevents a company name buried in a newsletter body from flipping status.
@@ -544,8 +557,8 @@ def run_parser():
     companies = _load_json(COMPANIES_FILE, [])
     app_status = _load_json(STATUS_FILE, {})
 
-    emails = fetch_recent_emails(service, days=21)
-    print(f"  Fetched {len(emails)} recent emails (21-day window).")
+    emails = fetch_recent_emails(service, days=120)
+    print(f"  Fetched {len(emails)} recent emails (120-day window).")
 
     custom_apps  = _load_json(CUSTOM_APPS_FILE, [])
     custom_ids   = {a["_id"] for a in custom_apps}
