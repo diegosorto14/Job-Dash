@@ -3,6 +3,7 @@ import os
 import base64
 import datetime
 import re
+import time
 from pathlib import Path
 
 from google.oauth2.credentials import Credentials
@@ -260,12 +261,14 @@ def fetch_recent_emails(service, days=3):
     results = service.users().messages().list(
         userId="me",
         q=f"after:{after}",
-        maxResults=500
+        maxResults=200
     ).execute()
     messages = results.get("messages", [])
 
     emails = []
-    for msg in messages:
+    for i, msg in enumerate(messages):
+        if i > 0 and i % 20 == 0:
+            time.sleep(2)
         m = service.users().messages().get(userId="me", id=msg["id"], format="full").execute()
         headers = {h["name"].lower(): h["value"] for h in m["payload"].get("headers", [])}
         emails.append({
