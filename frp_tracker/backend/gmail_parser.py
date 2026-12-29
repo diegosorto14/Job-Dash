@@ -146,6 +146,11 @@ KEYWORDS = {
         "we have received your application",
         "your application for",
         "thank you for submitting your application",
+        "thank you for your application",
+        "your application is under review",
+        "we have received your resume",
+        "thank you for expressing interest",
+        "your candidacy is being reviewed",
     ],
 }
 

@@ -907,5 +907,221 @@
     "opensMonth": "June",
     "closesMonth": "August",
     "link": "https://careers.gevernova.com/ge-vernova-financial-management-program-us-2027/job/R5046266"
+  },
+  {
+    "id": 102,
+    "company": "Boston Consulting Group",
+    "program": "Analyst (New Grad 2027)",
+    "sector": "Consulting & Professional Services",
+    "opensMonth": "August",
+    "closesMonth": "November",
+    "link": "https://careers.bcg.com"
+  },
+  {
+    "id": 103,
+    "company": "Bain & Company",
+    "program": "Associate Consultant (New Grad 2027)",
+    "sector": "Consulting & Professional Services",
+    "opensMonth": "August",
+    "closesMonth": "November",
+    "link": "https://www.bain.com/careers/find-a-role/"
+  },
+  {
+    "id": 104,
+    "company": "Accenture",
+    "program": "Analyst / Associate (New Grad 2027)",
+    "sector": "Consulting & Professional Services",
+    "opensMonth": "July",
+    "closesMonth": "November",
+    "link": "https://www.accenture.com/us-en/careers/local/united-states"
+  },
+  {
+    "id": 105,
+    "company": "Oliver Wyman",
+    "program": "Analyst (New Grad 2027)",
+    "sector": "Consulting & Professional Services",
+    "opensMonth": "August",
+    "closesMonth": "November",
+    "link": "https://www.oliverwyman.com/careers.html"
+  },
+  {
+    "id": 106,
+    "company": "Roland Berger",
+    "program": "Associate Consultant (New Grad 2027)",
+    "sector": "Consulting & Professional Services",
+    "opensMonth": "August",
+    "closesMonth": "December",
+    "link": "https://www.rolandberger.com/en/Career/"
+  },
+  {
+    "id": 107,
+    "company": "L.E.K. Consulting",
+    "program": "Associate Consultant (New Grad 2027)",
+    "sector": "Consulting & Professional Services",
+    "opensMonth": "August",
+    "closesMonth": "November",
+    "link": "https://www.lek.com/careers"
+  },
+  {
+    "id": 108,
+    "company": "A.T. Kearney",
+    "program": "Business Analyst (New Grad 2027)",
+    "sector": "Consulting & Professional Services",
+    "opensMonth": "August",
+    "closesMonth": "November",
+    "link": "https://www.kearney.com/careers"
+  },
+  {
+    "id": 109,
+    "company": "Booz Allen Hamilton",
+    "program": "Analyst (New Grad 2027)",
+    "sector": "Consulting & Professional Services",
+    "opensMonth": "July",
+    "closesMonth": "November",
+    "link": "https://careers.boozallen.com"
+  },
+  {
+    "id": 110,
+    "company": "Huron Consulting",
+    "program": "Analyst (New Grad 2027)",
+    "sector": "Consulting & Professional Services",
+    "opensMonth": "August",
+    "closesMonth": "December",
+    "link": "https://www.huronconsultinggroup.com/careers"
+  },
+  {
+    "id": 111,
+    "company": "FTI Consulting",
+    "program": "Analyst (New Grad 2027)",
+    "sector": "Consulting & Professional Services",
+    "opensMonth": "August",
+    "closesMonth": "December",
+    "link": "https://www.fticonsulting.com/careers"
+  },
+  {
+    "id": 112,
+    "company": "Guidehouse",
+    "program": "Analyst (New Grad 2027)",
+    "sector": "Consulting & Professional Services",
+    "opensMonth": "August",
+    "closesMonth": "December",
+    "link": "https://guidehouse.com/careers"
+  },
+  {
+    "id": 113,
+    "company": "West Monroe",
+    "program": "Analyst (New Grad 2027)",
+    "sector": "Consulting & Professional Services",
+    "opensMonth": "August",
+    "closesMonth": "December",
+    "link": "https://www.westmonroe.com/careers"
+  },
+  {
+    "id": 114,
+    "company": "Salesforce",
+    "program": "Financial Analyst (New Grad 2027)",
+    "sector": "Tech & Media",
+    "opensMonth": "August",
+    "closesMonth": "November",
+    "link": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site"
+  },
+  {
+    "id": 115,
+    "company": "Uber",
+    "program": "Financial Analyst (New Grad 2027)",
+    "sector": "Tech & Media",
+    "opensMonth": "August",
+    "closesMonth": "November",
+    "link": "https://www.uber.com/us/en/careers/"
+  },
+  {
+    "id": 116,
+    "company": "Airbnb",
+    "program": "Financial Analyst (New Grad 2027)",
+    "sector": "Tech & Media",
+    "opensMonth": "August",
+    "closesMonth": "November",
+    "link": "https://careers.airbnb.com"
+  },
+  {
+    "id": 117,
+    "company": "Stripe",
+    "program": "Financial Analyst (New Grad 2027)",
+    "sector": "Banking & Financial Services",
+    "opensMonth": "August",
+    "closesMonth": "November",
+    "link": "https://stripe.com/jobs"
+  },
+  {
+    "id": 118,
+    "company": "Palantir",
+    "program": "Financial Analyst / Forward Deployed (New Grad 2027)",
+    "sector": "Tech & Media",
+    "opensMonth": "August",
+    "closesMonth": "November",
+    "link": "https://www.palantir.com/careers/"
+  },
+  {
+    "id": 119,
+    "company": "Datadog",
+    "program": "Financial Analyst (New Grad 2027)",
+    "sector": "Tech & Media",
+    "opensMonth": "August",
+    "closesMonth": "December",
+    "link": "https://careers.datadoghq.com"
+  },
+  {
+    "id": 120,
+    "company": "Snowflake",
+    "program": "Financial Analyst (New Grad 2027)",
+    "sector": "Tech & Media",
+    "opensMonth": "August",
+    "closesMonth": "December",
+    "link": "https://careers.snowflake.com"
+  },
+  {
+    "id": 121,
+    "company": "Google (Alphabet)",
+    "program": "Business Development Rotational Program",
+    "sector": "Tech & Media",
+    "opensMonth": "August",
+    "closesMonth": "October",
+    "link": "https://careers.google.com"
+  },
+  {
+    "id": 122,
+    "company": "Meta",
+    "program": "Business Development Rotational (New Grad 2027)",
+    "sector": "Tech & Media",
+    "opensMonth": "July",
+    "closesMonth": "October",
+    "link": "https://www.metacareers.com"
+  },
+  {
+    "id": 123,
+    "company": "Cisco",
+    "program": "Business Development Rotational Program (New Grad 2027)",
+    "sector": "Tech & Media",
+    "opensMonth": "July",
+    "closesMonth": "November",
+    "link": "https://jobs.cisco.com"
+  },
+  {
+    "id": 124,
+    "company": "IBM",
+    "program": "Business Development / Consulting Rotational (New Grad 2027)",
+    "sector": "Consulting & Professional Services",
+    "opensMonth": "August",
+    "closesMonth": "November",
+    "link": "https://www.ibm.com/us-en/employment/"
+  },
+  {
+    "id": 125,
+    "company": "SAP",
+    "program": "Business Development Rotational (New Grad 2027)",
+    "sector": "Tech & Media",
+    "opensMonth": "August",
+    "closesMonth": "November",
+    "link": "https://jobs.sap.com"
   }
 ]

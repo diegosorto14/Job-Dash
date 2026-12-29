@@ -43,6 +43,7 @@ MONTH_TO_NUM = {
 }
 
 SEARCH_TERMS = [
+    # Finance Rotational Programs
     '"finance rotational program" 2027',
     '"finance leadership development program" 2027',
     '"finance leadership development" program 2027',
@@ -56,6 +57,25 @@ SEARCH_TERMS = [
     '"FLDP" finance 2027',
     'finance rotational program "new grad" 2027',
     'finance leadership program "full time" 2027',
+    # FP&A / Financial Analyst new grad
+    '"financial analyst" "new grad" 2027',
+    '"fp&a analyst" "new grad" 2027',
+    '"financial planning" analyst "class of 2027"',
+    '"financial analyst" "full time" "2027" entry level',
+    '"fp&a" "associate" "2027" "new grad"',
+    # Consulting entry level
+    '"associate consultant" "new grad" 2027',
+    '"business analyst" consulting "new grad" 2027',
+    '"analyst" consulting "class of 2027"',
+    '"management consulting" analyst "new grad" 2027',
+    '"strategy analyst" "new grad" 2027',
+    # Business Development Rotational
+    '"business development rotational" 2027',
+    '"business development program" "new grad" 2027',
+    '"rotational program" "business development" 2027',
+    # Broad new grad catch
+    'rotational program "new grad" "full time" 2027 finance',
+    'entry level analyst "class of 2027" finance consulting',
 ]
 
 HEADERS = {
@@ -80,7 +100,8 @@ def save_json(path, data):
     Path(path).parent.mkdir(parents=True, exist_ok=True)
     Path(path).write_text(json.dumps(data, indent=2))
 
-ROTATIONAL_KEYWORDS = [
+TARGET_KEYWORDS = [
+    # Finance Rotational
     "rotational", "rotation program",
     "leadership development program", "ldp",
     "finance development program", "fdp",
@@ -88,13 +109,26 @@ ROTATIONAL_KEYWORDS = [
     "finance rotational", "finance rotation",
     "finance associate program",
     "fp&a rotational", "frap", "afrp",
+    # FP&A / Financial Analyst new grad
+    "financial analyst", "fp&a analyst",
+    "financial planning and analysis",
+    "financial planning & analysis",
+    "fp&a associate",
+    # Consulting entry level
+    "associate consultant",
+    "business analyst",
+    "management consulting",
+    "strategy analyst",
+    "consulting analyst",
+    # Business Development Rotational
+    "business development rotational",
+    "business development program",
+    "business development associate",
 ]
 
-# Titles containing these words are NOT rotational programs even if they match above
-ROTATIONAL_BLOCKLIST = [
-    "investment banking analyst",
-    "full-time analyst",
-    "full time analyst",
+# Titles containing these words are excluded even if they match above
+TARGET_BLOCKLIST = [
+    "investment banking",
     "summer analyst",
     "internship",
     "intern ",
@@ -103,17 +137,23 @@ ROTATIONAL_BLOCKLIST = [
     "manager",
     "vice president",
     " vp ",
-    "associate, ",   # e.g. "Investment Banking Associate, ..."
+    "associate, ",
     "quantitative",
+    "data analyst",
+    "software",
+    "marketing analyst",
+    "hr analyst",
+    "it analyst",
+    "legal",
+    "accounting analyst",  # exclude pure accounting, keep FP&A
 ]
 
 def is_rotational(title):
+    """Return True if the title matches any target role for 2027 new grads."""
     t = title.lower()
-    # Must match at least one rotational keyword
-    if not any(kw in t for kw in ROTATIONAL_KEYWORDS):
+    if not any(kw in t for kw in TARGET_KEYWORDS):
         return False
-    # Must NOT match any blocklist phrase
-    if any(bad in t for bad in ROTATIONAL_BLOCKLIST):
+    if any(bad in t for bad in TARGET_BLOCKLIST):
         return False
     return True
 
