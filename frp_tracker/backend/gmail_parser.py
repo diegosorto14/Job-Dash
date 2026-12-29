@@ -258,17 +258,24 @@ def get_gmail_service():
 
 def fetch_recent_emails(service, days=3):
     after = int((datetime.datetime.now() - datetime.timedelta(days=days)).timestamp())
+    query = (
+        f"after:{after} "
+        "(subject:application OR subject:interview OR subject:offer OR "
+        "subject:\"thank you for applying\" OR subject:\"application received\" OR "
+        "subject:\"we received your application\" OR subject:hirevue OR "
+        "subject:\"phone screen\" OR subject:rejected OR subject:\"next steps\")"
+    )
     results = service.users().messages().list(
         userId="me",
-        q=f"after:{after}",
+        q=query,
         maxResults=200
     ).execute()
     messages = results.get("messages", [])
 
     emails = []
     for i, msg in enumerate(messages):
-        if i > 0 and i % 20 == 0:
-            time.sleep(2)
+        if i > 0 and i % 10 == 0:
+            time.sleep(1)
         m = service.users().messages().get(userId="me", id=msg["id"], format="full").execute()
         headers = {h["name"].lower(): h["value"] for h in m["payload"].get("headers", [])}
         emails.append({
