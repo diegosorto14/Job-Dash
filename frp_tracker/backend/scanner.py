@@ -668,7 +668,7 @@ def send_daily_email(new_jobs, new_programs, deadline_alerts):
     summary_label = ", ".join(subject_parts) if subject_parts else "No new postings today"
 
     msg = MIMEMultipart("alternative")
-    msg["Subject"] = "FRP Scanner — {} ({})".format(summary_label, today_str)
+    msg["Subject"] = "Job Scanner — {} ({})".format(summary_label, today_str)
     msg["From"]    = EMAIL_FROM
     msg["To"]      = EMAIL_TO
 
@@ -690,7 +690,7 @@ def send_daily_email(new_jobs, new_programs, deadline_alerts):
     if new_programs:
         progs_section = (
             "<h3 style='margin:20px 0 10px;color:#1e293b'>New Programs Discovered ({})</h3>"
-            "<p style='font-size:13px;color:#64748b;margin-bottom:8px'>Not in your original 100 — worth checking out!</p>"
+            "<p style='font-size:13px;color:#64748b;margin-bottom:8px'>New companies discovered — not yet in your tracked list.</p>"
             "<table style='width:100%;border-collapse:collapse;background:white;border-radius:8px'>"
             "<thead><tr style='background:#f0fdf4'>"
             "<th style='padding:10px;text-align:left'>Role / Company</th>"
@@ -719,11 +719,11 @@ def send_daily_email(new_jobs, new_programs, deadline_alerts):
     html = (
         "<html><body style='font-family:Arial,sans-serif;color:#333;max-width:700px;margin:0 auto'>"
         "<div style='background:#0f172a;padding:20px;border-radius:8px 8px 0 0'>"
-        "<h2 style='color:white;margin:0'>FRP Daily Scan</h2>"
+        "<h2 style='color:white;margin:0'>Daily Job Scan</h2>"
         "<p style='color:#94a3b8;margin:4px 0 0'>{}</p>"
         "</div>"
         "<div style='padding:20px;background:#f8fafc;border-radius:0 0 8px 8px'>"
-        "<p>Hey Diego — here's your daily FRP update.</p>"
+        "<p>Hey Diego — here's your daily jobs update. Only NEW roles you haven't seen are listed.</p>"
         "{}{}{}"
         "</div>"
         "</body></html>"
